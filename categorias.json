@@ -1,0 +1,46 @@
+[
+  {
+    "id": "productividad",
+    "nombre": "Productividad"
+  },
+  {
+    "id": "finanzas",
+    "nombre": "Finanzas"
+  },
+  {
+    "id": "salud",
+    "nombre": "Salud y bienestar"
+  },
+  {
+    "id": "educacion",
+    "nombre": "Educación"
+  },
+  {
+    "id": "utilidades",
+    "nombre": "Utilidades"
+  },
+  {
+    "id": "trabajo",
+    "nombre": "Trabajo y negocio"
+  },
+  {
+    "id": "hogar",
+    "nombre": "Hogar"
+  },
+  {
+    "id": "multimedia",
+    "nombre": "Multimedia"
+  },
+  {
+    "id": "comunicacion",
+    "nombre": "Comunicación"
+  },
+  {
+    "id": "entretenimiento",
+    "nombre": "Entretenimiento"
+  },
+  {
+    "id": "viajes",
+    "nombre": "Viajes y transporte"
+  }
+]

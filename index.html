@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f172a">
+  <title>Apps para Android · Descargas</title>
+  <meta name="description" content="Descarga e instala nuestras aplicaciones para Android.">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="marca">
+      <img src="img/favicon.png" alt="" class="logo">
+      <span class="nombre-marca">Apps</span>
+    </div>
+    <h1>Aplicaciones para Android</h1>
+    <p class="lema">Descárgalas gratis e instálalas en tu celular.</p>
+    <p id="aviso-pc" class="aviso-pc" hidden>Estás en un computador: abre <strong>app.nfck.app</strong> desde tu celular Android para instalar.</p>
+  </header>
+
+  <main>
+    <nav id="filtros" class="filtros" aria-label="Categorías" hidden></nav>
+    <section id="apps" class="apps" aria-live="polite">
+      <p class="cargando">Cargando apps…</p>
+    </section>
+
+    <section class="instalar" id="como-instalar">
+      <h2>Cómo instalar</h2>
+      <ol>
+        <li>Desde tu celular Android, toca <strong>Descargar APK</strong> en la app que quieras.</li>
+        <li>Abre el archivo descargado. Si el celular lo pide, permite <strong>"Instalar apps de origen desconocido"</strong> para tu navegador.</li>
+        <li>Toca <strong>Instalar</strong> y listo.</li>
+      </ol>
+      <p><strong>Para actualizar:</strong> descarga la versión nueva e instálala encima. Tus datos se conservan.</p>
+      <p class="nota">Son versiones de desarrollo: pueden tener errores.</p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>© <span id="anio"></span> · app.nfck.app</p>
+  </footer>
+
+  <template id="tpl-app">
+    <article class="app">
+      <img class="portada" alt="" loading="lazy">
+      <div class="cuerpo">
+        <div class="titulo">
+          <img class="icono" alt="">
+          <div>
+            <h2 class="nombre"></h2>
+            <span class="chip"></span>
+          </div>
+        </div>
+        <p class="descripcion"></p>
+        <p class="version"></p>
+        <div class="acciones"></div>
+        <details class="novedades" hidden>
+          <summary>Novedades</summary>
+          <ul></ul>
+        </details>
+      </div>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
