@@ -8,7 +8,7 @@ Página pública de descargas de nuestras **aplicaciones para Android**.
 
 | App | Categoría |
 |---|---|
-| — | — |
+| CENAST HeadCam | Multimedia |
 
 Las descargas están en [Releases](https://github.com/CaiRe111/Aplicaciones-APK/releases): cada versión tiene la etiqueta `<app>-v<versión>`, el `.apk` y un resumen de novedades.
 

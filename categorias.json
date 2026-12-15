@@ -42,5 +42,9 @@
   {
     "id": "viajes",
     "nombre": "Viajes y transporte"
+  },
+  {
+    "id": "headcam",
+    "nombre": "`multimedia`"
   }
 ]

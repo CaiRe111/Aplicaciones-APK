@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "id": "headcam",
+    "nombre": "CENAST HeadCam",
+    "categoria": "multimedia",
+    "orientacion": "Horizontal",
+    "descripcion": "Mueve una cámara pan/tilt con el movimiento de tu cabeza (BLE + ESP32) y mira su video en vivo, con grabación y modo VR."
+  }
+]
