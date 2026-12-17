@@ -50,5 +50,9 @@
   {
     "id": "dronsim",
     "nombre": "`entretenimiento`"
+  },
+  {
+    "id": "nfc-rec",
+    "nombre": "`utilidades`"
   }
 ]

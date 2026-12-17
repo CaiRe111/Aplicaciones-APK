@@ -12,5 +12,12 @@
     "categoria": "entretenimiento",
     "orientacion": "Horizontal",
     "descripcion": "Simulador de vuelo de dron arcade en 3D: vuela con dos joysticks en el celular y míralo en grande en el TV duplicando la pantalla."
+  },
+  {
+    "id": "nfc-rec",
+    "nombre": "NFC-Rec",
+    "categoria": "utilidades",
+    "orientacion": "Vertical",
+    "descripcion": "Graba etiquetas NFC (NTAG213/215) con un enlace, una red Wi-Fi o un equipo Bluetooth para conectarse con solo acercar el celular."
   }
 ]
