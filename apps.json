@@ -5,5 +5,12 @@
     "categoria": "multimedia",
     "orientacion": "Horizontal",
     "descripcion": "Mueve una cámara pan/tilt con el movimiento de tu cabeza (BLE + ESP32) y mira su video en vivo, con grabación y modo VR."
+  },
+  {
+    "id": "dronsim",
+    "nombre": "CENAST DronSim",
+    "categoria": "entretenimiento",
+    "orientacion": "Horizontal",
+    "descripcion": "Simulador de vuelo de dron arcade en 3D: vuela con dos joysticks en el celular y míralo en grande en el TV duplicando la pantalla."
   }
 ]

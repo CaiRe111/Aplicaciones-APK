@@ -46,5 +46,9 @@
   {
     "id": "headcam",
     "nombre": "`multimedia`"
+  },
+  {
+    "id": "dronsim",
+    "nombre": "`entretenimiento`"
   }
 ]
