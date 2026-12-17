@@ -49,9 +49,11 @@ function boton(texto, url, clase) {
 function tarjeta(app, ultima, categorias) {
   const n = document.getElementById('tpl-app').content.cloneNode(true);
   n.querySelector('.app').dataset.categoria = app.categoria || '';
-  n.querySelector('.portada').src = `img/${app.id}-portada.jpg`;
+  // ?v=<versión>: cada versión nueva obliga a descargar el ícono y la portada (evita la caché vieja)
+  const v = ultima ? `?v=${ultima.ver}` : '';
+  n.querySelector('.portada').src = `img/${app.id}-portada.jpg${v}`;
   n.querySelector('.portada').alt = `Captura de ${app.nombre}`;
-  n.querySelector('.icono').src = `img/${app.id}-icono.png`;
+  n.querySelector('.icono').src = `img/${app.id}-icono.png${v}`;
   n.querySelector('.nombre').textContent = app.nombre;
   n.querySelector('.chip').textContent = categorias[app.categoria] || app.categoria || '';
   n.querySelector('.descripcion').textContent = app.descripcion || '';
