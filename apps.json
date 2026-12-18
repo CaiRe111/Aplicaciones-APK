@@ -18,7 +18,7 @@
     "nombre": "NFC-Rec",
     "categoria": "utilidades",
     "orientacion": "Vertical",
-    "descripcion": "Graba etiquetas NFC (NTAG213/215) con un enlace, una red Wi-Fi o un equipo Bluetooth para conectarse con solo acercar el celular."
+    "descripcion": "Graba y lee etiquetas NFC (NTAG213/215): enlaces, redes Wi-Fi y equipos Bluetooth, con historial para volver a grabarlas."
   },
   {
     "id": "dronlearn",
