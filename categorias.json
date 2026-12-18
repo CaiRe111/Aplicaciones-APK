@@ -54,5 +54,9 @@
   {
     "id": "nfc-rec",
     "nombre": "`utilidades`"
+  },
+  {
+    "id": "dronlearn",
+    "nombre": "`educacion`"
   }
 ]

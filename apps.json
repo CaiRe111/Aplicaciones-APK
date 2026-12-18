@@ -19,5 +19,12 @@
     "categoria": "utilidades",
     "orientacion": "Vertical",
     "descripcion": "Graba etiquetas NFC (NTAG213/215) con un enlace, una red Wi-Fi o un equipo Bluetooth para conectarse con solo acercar el celular."
+  },
+  {
+    "id": "dronlearn",
+    "nombre": "CENAST DronLearn",
+    "categoria": "educacion",
+    "orientacion": "Vertical",
+    "descripcion": "Aprende drones de básico a avanzado: lecciones cortas con ilustraciones, piezas del dron, cómo pilotarlo y normativa de la Aerocivil en Colombia, con un quiz por nivel. Funciona sin internet."
   }
 ]
