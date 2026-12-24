@@ -18,7 +18,7 @@
     "nombre": "NFC-Rec",
     "categoria": "utilidades",
     "orientacion": "Vertical",
-    "descripcion": "Graba y lee etiquetas NFC (NTAG213/215): enlaces, redes Wi-Fi y equipos Bluetooth, con historial para volver a grabarlas."
+    "descripcion": "Graba y lee etiquetas NFC (NTAG213/215): enlaces, Wi-Fi, Bluetooth, contactos, llamadas, SMS, texto y ubicaciones, con plantillas, grabado en serie e historial."
   },
   {
     "id": "dronlearn",
