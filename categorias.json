@@ -58,5 +58,9 @@
   {
     "id": "dronlearn",
     "nombre": "`educacion`"
+  },
+  {
+    "id": "medidar",
+    "nombre": "`utilidades`"
   }
 ]

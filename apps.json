@@ -26,5 +26,12 @@
     "categoria": "educacion",
     "orientacion": "Vertical",
     "descripcion": "Aprende drones de básico a avanzado: lecciones cortas con ilustraciones, piezas del dron, cómo pilotarlo y normativa de la Aerocivil en Colombia, con un quiz por nivel. Funciona sin internet."
+  },
+  {
+    "id": "medidar",
+    "nombre": "MedidAR",
+    "categoria": "utilidades",
+    "orientacion": "Vertical",
+    "descripcion": "Mide distancias con la cámara usando realidad aumentada: marca dos puntos en el piso, una mesa o una pared y mira la medida en vivo. Necesita un celular compatible con ARCore."
   }
 ]
